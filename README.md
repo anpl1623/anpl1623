@@ -80,7 +80,9 @@ Patches sent upstream to projects I don't own.
 
 ### 💼 Experience
 
-**Software Engineer, [4URSPACE](https://4urspace.com)** (March 2026 to present, New York, NY)
+**Member of Technical Staff, [WithCoverage](https://withcoverage.com)** (November 2026 to Present, New York, NY)
+
+**Software Engineer, [4URSPACE](https://4urspace.com)** (March 2026 to November 2026, New York, NY)
 
 - Designed and shipped the Location/Projects Map, a geospatial dashboard with a filterable data grid and team-configurable pins, now the default landing experience for enterprise accounts
 - Implemented FIDO2/WebAuthn passkey authentication across web and mobile on **AWS Cognito**, adding a passwordless login path alongside the existing auth flows
